@@ -1,0 +1,59 @@
+# Regenera index.html y eventos.html cuando alguien guarda cambios en el editor (Pages CMS).
+name: Construir sitio
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'data/**'
+      - 'plantillas/**'
+      - 'scripts/**'
+      - 'img/**'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: construir-sitio
+  cancel-in-progress: false
+
+jobs:
+  construir:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Instalar dependencias
+        run: pip install jinja2==3.1.6 pillow
+
+      - name: Generar páginas y optimizar fotos
+        run: python scripts/construir.py
+
+      - name: Guardar cambios
+        id: guardar
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A index.html eventos.html img
+          if git diff --cached --quiet; then
+            echo "Sin cambios en las páginas."
+          else
+            git commit -m "Actualizar sitio desde el editor"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+
+      - name: Publicar en GitHub Pages
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          curl -fsS -X POST \
+            -H "Authorization: Bearer $GH_TOKEN" \
+            -H "Accept: application/vnd.github+json" \
+            "https://api.github.com/repos/${{ github.repository }}/pages/builds" || echo "Aviso: no se pudo pedir la publicación; GitHub Pages la hará con el siguiente cambio."

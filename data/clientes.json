@@ -1,0 +1,90 @@
+[
+  {
+    "titulo": "Crédito para comercio",
+    "nota": "",
+    "texto": "Capital de trabajo para surtir tu negocio: compra más mercadería, amplía tu inventario y aprovecha las temporadas de mayor venta.",
+    "foto": "/img/cliente-tienda.jpg",
+    "enfoque": "40% 50%",
+    "tema_whatsapp": "comercio"
+  },
+  {
+    "titulo": "Crédito agropecuario",
+    "nota": "",
+    "texto": "Financiamiento para la siembra y la cosecha: semillas, fertilizantes, insumos y el cuidado de tu ganado, en los tiempos que el campo necesita.",
+    "foto": "/img/cliente-ganadero.jpg",
+    "enfoque": "50% 55%",
+    "tema_whatsapp": "agropecuario"
+  },
+  {
+    "titulo": "Crédito para industria",
+    "nota": "",
+    "texto": "Te ayudamos a equipar tu taller: maquinaria, herramientas y materia prima para producir más y aceptar pedidos más grandes.",
+    "foto": "/img/cliente-carpinteria.jpg",
+    "enfoque": "50% 50%",
+    "tema_whatsapp": "industria"
+  },
+  {
+    "titulo": "Crédito para servicios",
+    "nota": "",
+    "texto": "Para quien atiende clientes todos los días: equipo, mobiliario y productos para mejorar tu servicio y atender a más personas.",
+    "foto": "/img/cliente-unas.jpg",
+    "enfoque": "45% 50%",
+    "tema_whatsapp": "servicios"
+  },
+  {
+    "titulo": "Crédito para transporte",
+    "nota": "",
+    "texto": "Financiamiento para trabajar con tu propio vehículo: compra, reparación, llantas y repuestos para no detener tu trabajo.",
+    "foto": "/img/cliente-mototaxi.jpg",
+    "enfoque": "50% 72%",
+    "tema_whatsapp": "transporte"
+  },
+  {
+    "titulo": "Crédito para producción de alimentos",
+    "nota": "",
+    "texto": "Hornos, equipo e insumos para producir más cada día y llevar tus productos a más clientes.",
+    "foto": "/img/cliente-panaderia.jpg",
+    "enfoque": "50% 42%",
+    "tema_whatsapp": "producción de alimentos"
+  },
+  {
+    "titulo": "Microcrédito multidestino",
+    "nota": "Montos mínimos desde $100.00",
+    "texto": "Para lo que tu negocio necesite: una máquina nueva, materiales o capital para un pedido especial, con un trámite ágil.",
+    "foto": "/img/cliente-costureria.jpg",
+    "enfoque": "70% 50%",
+    "tema_whatsapp": "microcrédito multidestino"
+  },
+  {
+    "titulo": "Capital de trabajo",
+    "nota": "",
+    "texto": "El crédito que se ajusta a las necesidades de tu negocio: compra tus insumos por mayor y mantén tu negocio abastecido, permitiéndote incrementar tus ventas. Te damos una respuesta rápida para que no pierdas ventas.",
+    "foto": "/img/cliente-tortilleria.jpg",
+    "enfoque": "50% 50%",
+    "tema_whatsapp": "capital de trabajo"
+  },
+  {
+    "titulo": "Crédito para emprender",
+    "nota": "",
+    "texto": "¿Quieres iniciar o hacer crecer tu negocio? Financiamos capital de trabajo o inversión para lo que necesites, ya sea ampliar o abrir tu nuevo negocio.",
+    "foto": "/img/cliente-comida.jpg",
+    "enfoque": "50% 45%",
+    "tema_whatsapp": "emprendimiento"
+  },
+  {
+    "titulo": "Crédito para talleres",
+    "nota": "",
+    "texto": "Financiamientos para la adquisición de herramienta especializada y/o equipo de última generación para que tu taller cuente con la mejor tecnología.",
+    "foto": "/img/cliente-electronica.jpg",
+    "enfoque": "40% 50%",
+    "tema_whatsapp": "talleres"
+  },
+  {
+    "titulo": "Crédito para comerciantes",
+    "nota": "",
+    "texto": "A ti que deseas emprender tu propio negocio, en Mi Crédito encuentras la oportunidad de financiamiento para obtener capital.",
+    "foto": "/img/cliente-tamales.jpg",
+    "enfoque": "50% 50%",
+    "tema_whatsapp": "comerciantes"
+  }
+]

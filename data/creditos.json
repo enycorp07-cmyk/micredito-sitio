@@ -1,0 +1,40 @@
+{
+  "titulo": "Un crédito para cada etapa de tu trabajo y tu hogar.",
+  "introduccion": "Siete líneas de crédito pensadas para el comercio, el campo y la familia. Un asesor te indica los requisitos y las condiciones de cada una.",
+  "foto": "/img/cliente-barberia.jpg",
+  "descripcion_foto": "Cliente de Mi Crédito en su barbería",
+  "pie_foto": "Cliente de Mi Crédito: su propia barbería",
+  "lineas": [
+    {
+      "titulo": "Comercio",
+      "texto": "Capital de trabajo para surtir tu tienda, puesto o negocio y vender más.",
+      "icono": "comercio"
+    },
+    {
+      "titulo": "Agropecuario",
+      "texto": "Para siembras, cosechas, ganado e insumos del campo.",
+      "icono": "campo"
+    },
+    {
+      "titulo": "Mejoramiento de vivienda",
+      "texto": "Repara, amplía o mejora tu casa por etapas, a tu ritmo.",
+      "icono": "vivienda"
+    },
+    {
+      "titulo": "Consumo",
+      "texto": "Para gastos personales y familiares: estudios, salud o compras del hogar.",
+      "icono": "consumo"
+    },
+    {
+      "titulo": "Industria",
+      "texto": "Maquinaria, materia prima y equipo para talleres y pequeñas industrias.",
+      "icono": "industria"
+    },
+    {
+      "titulo": "Servicio",
+      "texto": "Para quienes ofrecen un oficio o servicio: transporte, belleza, reparaciones y más.",
+      "icono": "servicio"
+    }
+  ],
+  "microcredito_texto": "para lo que necesites, con un trámite ágil."
+}

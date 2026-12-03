@@ -1,15 +1,265 @@
-# Editor de contenido (Pages CMS) — https://app.pagescms.org
+# Editor de contenido del sitio (Pages CMS) — https://app.pagescms.org
+# Al guardar, GitHub Actions vuelve a generar el sitio y lo publica en 1–3 minutos.
 media:
-  input: img/eventos
-  output: /img/eventos
-  categories: [image]
+  - name: fotos
+    label: Fotos del sitio
+    input: img
+    output: /img
+    rename: safe
+    categories: [image]
+  - name: eventos
+    label: Fotos de eventos
+    input: img/eventos
+    output: /img/eventos
+    rename: safe
+    categories: [image]
 
 content:
+  # ---------------------------------------------------------------- Contacto
+  - name: contacto
+    label: Contacto y horario
+    type: file
+    path: data/contacto.json
+    fields:
+      - name: telefono
+        label: Teléfono fijo
+        type: string
+        required: true
+        description: "Ejemplo: 2628-2505"
+      - name: whatsapp
+        label: WhatsApp
+        type: string
+        required: true
+        description: "Número de 8 dígitos, ejemplo 7724-5973. Todos los botones de WhatsApp del sitio usan este número."
+      - name: correo
+        label: Correo
+        type: string
+        required: true
+      - name: horario
+        label: Horario de atención
+        type: string
+        required: true
+        description: "Ejemplo: 8:00 a. m. – 3:30 p. m."
+      - name: direccion
+        label: Dirección
+        type: string
+        required: true
+        description: Se muestra en la tarjeta del mapa y al pie de la página.
+      - name: texto_visita
+        label: Texto de la sección Contacto
+        type: text
+      - name: facebook
+        label: Enlace de Facebook
+        type: string
+
+  # ---------------------------------------------------------------- Tasas
+  - name: tasas
+    label: Tasas y montos
+    type: file
+    path: data/tasas.json
+    fields:
+      - name: plazo_fijo_tasa
+        label: Depósito a plazo fijo — tasa anual (%)
+        type: number
+        required: true
+        description: "Solo el número, sin el signo %. Ejemplo: 5 o 5.5"
+        options: { min: 0, max: 30 }
+      - name: plazo_fijo_apertura
+        label: Depósito a plazo fijo — apertura mínima
+        type: string
+        required: true
+        description: "Ejemplo: $500.00"
+      - name: plazo_fijo_plazos
+        label: Depósito a plazo fijo — plazos (meses)
+        type: number
+        list: true
+        description: "Un plazo por línea, en meses. Ejemplo: 6, 12, 24"
+      - name: ahorro_apertura
+        label: Cuenta de ahorro a la vista — apertura
+        type: string
+        required: true
+        description: "Ejemplo: $10.00"
+      - name: accion_preferente
+        label: Acción preferente (requisito)
+        type: string
+        required: true
+        description: "Ejemplo: $1.00"
+      - name: microcredito_minimo
+        label: Microcrédito multidestino — monto mínimo
+        type: string
+        required: true
+        description: "Ejemplo: $100.00. Si lo cambias, revisa también el texto de la diapositiva y de la fila de clientes que lo mencionan."
+
+  # ---------------------------------------------------------------- Carrusel
+  - name: carrusel
+    label: Carrusel de la portada
+    type: file
+    path: data/carrusel.json
+    list:
+      min: 1
+      max: 12
+      collapsible:
+        collapsed: true
+        summary: '{index}. {etiqueta}'
+    fields:
+      - name: etiqueta
+        label: Etiqueta (texto pequeño verde)
+        type: string
+        required: true
+      - name: titulo
+        label: Título
+        type: string
+        required: true
+        description: "Pon entre *asteriscos* las palabras que quieres resaltar en verde. Ejemplo: Tu negocio, *siempre surtido*."
+      - name: texto
+        label: Texto
+        type: text
+        required: true
+      - name: foto
+        label: Foto
+        type: image
+        required: true
+        options: { media: fotos }
+      - name: descripcion_foto
+        label: Descripción de la foto
+        type: string
+        description: "Para lectores de pantalla y Google. Ejemplo: Clienta de Mi Crédito en su tienda."
+      - name: enfoque
+        label: Enfoque de la foto (opcional)
+        type: string
+        default: "50% 50%"
+        description: "Qué parte de la foto se ve cuando se recorta: horizontal y vertical en %. 50% 50% es el centro; 50% 30% muestra más arriba; 30% 50% más a la izquierda."
+      - name: tema_whatsapp
+        label: Tema del mensaje de WhatsApp
+        type: string
+        description: 'El botón abre WhatsApp con "Quiero información sobre el crédito de ...". Ejemplo: agropecuario. La primera diapositiva lleva al formulario de solicitud.'
+
+  # ---------------------------------------------------------------- Créditos
+  - name: creditos
+    label: Créditos (tarjetas)
+    type: file
+    path: data/creditos.json
+    fields:
+      - name: titulo
+        label: Título de la sección
+        type: string
+        required: true
+      - name: introduccion
+        label: Introducción
+        type: text
+        description: Si agregas o quitas líneas de crédito, actualiza aquí el número ("Siete líneas...").
+      - name: foto
+        label: Foto de la sección
+        type: image
+        required: true
+        options: { media: fotos }
+      - name: descripcion_foto
+        label: Descripción de la foto
+        type: string
+      - name: pie_foto
+        label: Pie de foto
+        type: string
+      - name: lineas
+        label: Líneas de crédito
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{index}. {titulo}'
+        description: También aparecen como opciones en el formulario de solicitud.
+        fields:
+          - name: titulo
+            label: Nombre
+            type: string
+            required: true
+          - name: texto
+            label: Descripción
+            type: text
+            required: true
+          - name: icono
+            label: Ícono
+            type: select
+            options:
+              values:
+                - { value: comercio, label: Bolsa (comercio) }
+                - { value: campo, label: Planta (campo) }
+                - { value: vivienda, label: Casa (vivienda) }
+                - { value: consumo, label: Billete (consumo) }
+                - { value: industria, label: Fábrica (industria) }
+                - { value: servicio, label: Herramienta (servicio) }
+      - name: microcredito_texto
+        label: Microcrédito multidestino — texto después del monto
+        type: string
+        description: 'Se muestra como "Montos desde $100.00 ..." usando el monto de Tasas y montos.'
+
+  # ---------------------------------------------------------------- Clientes
+  - name: clientes
+    label: Clientes (fotos y créditos)
+    type: file
+    path: data/clientes.json
+    list:
+      min: 1
+      collapsible:
+        collapsed: true
+        summary: '{index}. {titulo}'
+    fields:
+      - name: titulo
+        label: Título
+        type: string
+        required: true
+        description: "Ejemplo: Crédito para comercio"
+      - name: nota
+        label: Nota destacada (opcional)
+        type: string
+        description: "Ejemplo: Montos mínimos desde $100.00"
+      - name: texto
+        label: Texto
+        type: text
+        required: true
+        description: Cómo puede ayudar Mi Crédito, sin describir lo que hace la persona en la foto.
+      - name: foto
+        label: Foto del cliente
+        type: image
+        required: true
+        options: { media: fotos }
+      - name: enfoque
+        label: Enfoque de la foto (opcional)
+        type: string
+        default: "50% 50%"
+        description: "50% 50% es el centro; 50% 30% muestra más arriba; 30% 50% más a la izquierda."
+      - name: tema_whatsapp
+        label: Tema del mensaje de WhatsApp
+        type: string
+        description: 'El botón abre WhatsApp con "Quiero información sobre el crédito de ...". Ejemplo: comercio.'
+
+  # ---------------------------------------------------------------- Nosotros
+  - name: nosotros
+    label: Nosotros (misión, visión, valores)
+    type: file
+    path: data/nosotros.json
+    fields:
+      - name: mision_titulo
+        label: Misión — título
+        type: string
+      - name: mision
+        label: Misión — texto
+        type: text
+      - name: vision_titulo
+        label: Visión — título
+        type: string
+      - name: vision
+        label: Visión — texto
+        type: text
+      - name: valores
+        label: Valores
+        type: string
+        list: true
+
+  # ---------------------------------------------------------------- Eventos
   - name: eventos
     label: Eventos
     type: file
     path: data/eventos.json
-    format: json
     list: true
     fields:
       - name: titulo
@@ -20,8 +270,8 @@ content:
       - name: fecha
         label: Fecha
         type: date
-        format: yyyy-MM-dd
         required: true
+        options: { format: yyyy-MM-dd }
         description: Los eventos con fecha de hoy en adelante aparecen en "Próximos eventos"; los demás, en "Eventos anteriores".
       - name: hora
         label: Hora (opcional)
@@ -34,16 +284,19 @@ content:
       - name: tipo
         label: Tipo de participación
         type: select
-        values: ["Organizado por Mi Crédito", "Participamos"]
+        options:
+          values: ["Organizado por Mi Crédito", "Participamos"]
       - name: foto
         label: Foto principal
         type: image
+        options: { media: eventos }
         description: Foto horizontal, de preferencia. Se muestra en la tarjeta del evento.
       - name: galeria
         label: Más fotos (opcional)
         type: image
-        multiple:
-          max: 12
+        options:
+          media: eventos
+          multiple: { max: 12 }
       - name: descripcion
         label: Descripción
         type: text

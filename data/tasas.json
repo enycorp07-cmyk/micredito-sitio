@@ -1,0 +1,12 @@
+{
+  "plazo_fijo_tasa": 5,
+  "plazo_fijo_apertura": "$500.00",
+  "plazo_fijo_plazos": [
+    6,
+    12,
+    24
+  ],
+  "ahorro_apertura": "$10.00",
+  "accion_preferente": "$1.00",
+  "microcredito_minimo": "$100.00"
+}

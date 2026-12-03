@@ -1,0 +1,470 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mi Crédito S.C.</title>
+<meta name="description" content="Mi Crédito S.C. — créditos, ahorro y depósitos a plazo en Ciudad El Triunfo, Usulután Norte. Atención personalizada y respuesta rápida.">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="canonical" href="https://micreditosc.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://micreditosc.com/">
+<meta property="og:title" content="Mi Crédito S.C. | Créditos y ahorro en Ciudad El Triunfo">
+<meta property="og:description" content="Créditos, ahorro y depósitos a plazo en Ciudad El Triunfo, Usulután Norte. Atención personalizada y respuesta rápida.">
+<meta property="og:image" content="https://micreditosc.com/{{ foto(carrusel[0].foto).src }}">
+<meta property="og:locale" content="es_SV">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Albert+Sans:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="css/sitio.css">
+</head><body>
+
+<!-- ===== Íconos reutilizables ===== -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2a9.9 9.9 0 0 0-8.5 15l-1.4 5.1 5.2-1.4A9.9 9.9 0 1 0 12.04 2Zm0 18.1a8.2 8.2 0 0 1-4.2-1.15l-.3-.18-3.1.8.83-3-.2-.31a8.2 8.2 0 1 1 6.97 3.84Zm4.5-6.14c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.55.12-.16.25-.63.8-.78.97-.14.16-.29.18-.53.06a6.7 6.7 0 0 1-3.34-2.92c-.25-.43.25-.4.72-1.34.08-.16.04-.3-.02-.43-.06-.12-.55-1.33-.76-1.82-.2-.48-.4-.41-.55-.42h-.47a.9.9 0 0 0-.65.3 2.7 2.7 0 0 0-.85 2.02 4.7 4.7 0 0 0 .99 2.5 10.8 10.8 0 0 0 4.13 3.65c1.54.66 2.14.72 2.91.6.47-.07 1.46-.6 1.66-1.17.2-.58.2-1.07.15-1.17-.06-.11-.22-.17-.47-.29Z"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M5 3h3.5l1.7 4.3-2.2 1.4a11 11 0 0 0 5.3 5.3l1.4-2.2L19 13.5V17a2 2 0 0 1-2.2 2A16 16 0 0 1 3 5.2 2 2 0 0 1 5 3Z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></g></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></g></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></g></symbol>
+    <symbol id="i-fb" viewBox="0 0 24 24"><path fill="currentColor" d="M13.5 21v-7.6h2.6l.4-3h-3V8.5c0-.87.25-1.46 1.5-1.46h1.6V4.36A21 21 0 0 0 14.3 4.2c-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21h3.1Z"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+  </defs>
+</svg>
+
+{% include "_topbar.j2" %}
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="#inicio" aria-label="Mi Crédito S.C., ir al inicio">
+      <img class="mark" src="img/logo-icono.png" alt="" width="52" height="52">
+      <span class="brand-name">Mi Crédito<small>S.C. de R.L. de C.V.</small></span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">Menú</button>
+    <nav class="main" id="mainNav">
+      <ul>
+        <li><a href="#creditos">Créditos</a></li>
+        <li><a href="#ahorro">Ahorro</a></li>
+        <li><a href="#clientes">Clientes</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="/eventos">Eventos</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+        <li><a class="cta" href="#solicitud">Solicitar crédito</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="inicio">
+
+  <!-- Héroe -->
+  <section class="hero" style="padding:0" aria-labelledby="hero-title" aria-roledescription="carrusel">
+    <div class="hero-copy on-dark">
+      <div class="hero-texts">
+{% for sl in carrusel %}
+        <div class="hero-text{% if loop.first %} is-active{% endif %}" data-slide="{{ loop.index0 }}"{% if not loop.first %} aria-hidden="true"{% endif %}>
+          <span class="eyebrow">{{ sl.etiqueta }}</span>
+          {% if loop.first %}<h1 id="hero-title" class="hero-title">{{ sl.titulo|resaltar }}</h1>{% else %}<h2 class="hero-title">{{ sl.titulo|resaltar }}</h2>{% endif +%}
+          <p class="lead">{{ sl.texto }}</p>
+          <div class="actions">
+            {% if loop.first %}<a class="btn btn-leaf" href="#solicitud">Solicitar mi crédito <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>{% else %}<a class="btn btn-leaf" href="{{ wa_credito(sl.tema_whatsapp or sl.etiqueta) }}" target="_blank" rel="noopener">Solicitar información <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>{% endif +%}
+            <a class="btn btn-ghost" href="{{ wa }}" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg> Escríbenos</a>
+          </div>
+        </div>
+{% endfor %}      </div>
+      <div class="hero-dots" role="group" aria-label="Diapositivas">{% for sl in carrusel %}<button type="button" class="hero-dot{% if loop.first %} is-active{% endif %}" data-go="{{ loop.index0 }}" aria-label="Ver diapositiva {{ loop.index }} de {{ carrusel|length }}"{% if loop.first %} aria-current="true"{% endif %}></button>{% endfor %}</div>
+    </div>
+    <figure class="hero-photo" style="margin:0">
+{% for sl in carrusel %}{% set im = foto(sl.foto) %}      <div class="hero-slide{% if loop.first %} is-active{% endif %}" data-slide="{{ loop.index0 }}" style="--pos:{{ sl.enfoque or '50% 50%' }}"{% if not loop.first %} aria-hidden="true"{% endif %}><img {% if loop.first %}src="{{ im.src }}" fetchpriority="high"{% else %}data-src="{{ im.src }}"{% endif %} alt="{{ sl.descripcion_foto or 'Cliente de Mi Crédito' }}" width="{{ im.w }}" height="{{ im.h }}"></div>
+{% endfor %}      <figcaption>Clientes de Mi Crédito</figcaption>
+    </figure>
+  </section>
+
+  <!-- Diferenciadores -->
+  <div class="pillars">
+    <div class="wrap">
+      <div class="pillar">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="#0d140f" stroke-width="1.8" stroke-linecap="round"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><path d="M16 11.5l2 2 3.5-4"/></g></svg>
+        <div><h3>Atención personalizada</h3><p>Te conocemos por tu nombre y entendemos tu negocio antes de ofrecerte un producto.</p></div>
+      </div>
+      <div class="pillar">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-clock" style="color:#0d140f"/></svg>
+        <div><h3>Respuesta rápida</h3><p>Trámites sencillos y una respuesta pronta para que tu oportunidad no se pierda.</p></div>
+      </div>
+      <div class="pillar">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin" style="color:#0d140f"/></svg>
+        <div><h3>Cerca de ti</h3><p>Desde Ciudad El Triunfo atendemos a clientes de Usulután y San Miguel.</p></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Créditos -->
+  <section id="creditos" aria-labelledby="cred-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Créditos</span>
+        <h2 id="cred-title">{{ creditos.titulo }}</h2>
+        <p>{{ creditos.introduccion }}</p>
+      </div>
+      <div class="credits-layout">
+        <figure class="credit-photo" style="margin:0">
+{% set im = foto(creditos.foto) %}          <img src="{{ im.src }}" alt="{{ creditos.descripcion_foto }}" width="{{ im.w }}" height="{{ im.h }}">
+          <figcaption>{{ creditos.pie_foto }}</figcaption>
+        </figure>
+        <div class="credit-list">
+{% for c in creditos.lineas %}
+          <article class="credit">
+            <span class="ic">{{ icono(c.icono) }}</span>
+            <h3>{{ c.titulo }}</h3>
+            <p>{{ c.texto }}</p>
+          </article>
+{% endfor %}          <article class="credit wide">
+            <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="#0d140f" stroke-width="2" stroke-linecap="round"><circle cx="6" cy="12" r="2"/><circle cx="18" cy="6" r="2"/><circle cx="18" cy="18" r="2"/><path d="M8 11l8-4M8 13l8 4"/></g></svg></span>
+            <div>
+              <h3>Microcrédito multidestino</h3>
+              <p>Montos desde {{ tasas.microcredito_minimo }} {{ creditos.microcredito_texto }}</p>
+            </div>
+            <a class="btn btn-leaf" href="#solicitud">Solicitar</a>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ahorro -->
+  <section id="ahorro" class="savings" aria-labelledby="ahorro-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Ahorro e inversión</span>
+        <h2 id="ahorro-title">Haz crecer tu dinero con nosotros.</h2>
+        <p>Dos formas de ahorrar: una para tener tu dinero disponible cuando lo necesites y otra para hacerlo rendir más a un plazo fijo.</p>
+      </div>
+      <article class="dpf-banner" aria-labelledby="dpf-title">
+        <figure class="dpf-photo">
+          <div class="piggy">
+            <div class="coin-drop" aria-hidden="true"><span class="coin"></span><span class="coin"></span><span class="coin"></span></div>
+            <img class="piggy-img" src="img/alcancia-rosa.webp" alt="Alcancía rosada en forma de cerdito" width="545" height="544" loading="lazy">
+            <span class="spark sp1" aria-hidden="true"></span><span class="spark sp2" aria-hidden="true"></span><span class="spark sp3" aria-hidden="true"></span>
+          </div>
+        </figure>
+        <div class="dpf-body">
+          <span class="eyebrow">Depósito a plazo fijo</span>
+          <h3 id="dpf-title">Pon a trabajar tu dinero con una tasa de alto rendimiento.</h3>
+          <div class="dpf-rate"><span class="dpf-from">Desde</span><strong class="count-up" data-to="{{ tasa }}">{{ tasa }}%</strong><span class="dpf-unit">anual</span></div>
+          <div class="dpf-terms" role="list" aria-label="Plazos disponibles">
+            {% for p in tasas.plazo_fijo_plazos %}<span role="listitem">{{ p }} meses</span>{% endfor +%}
+          </div>
+          <p class="dpf-note">Apertura mínima de {{ tasas.plazo_fijo_apertura }}. Al vencimiento recibes tu capital o lo renuevas, como prefieras.</p>
+          <a class="btn btn-leaf" href="{{ wa_msg('el depósito a plazo fijo') }}" target="_blank" rel="noopener">Solicitar información <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+      </article>
+      <div class="save-grid">
+        <article class="save-card">
+          <div class="save-photos">
+            <img src="img/ahorro-vista.jpg" alt="Mano guardando billetes en un frasco de ahorro" width="1200" height="800" loading="lazy">
+          </div>
+          <div class="save-body">
+            <span class="eyebrow">Cuenta de ahorro a la vista</span>
+            <h3>Tu dinero disponible cuando lo necesites.</h3>
+            <p>Ahorra poco a poco y retira en cualquier momento. Ideal para el fondo del negocio o los gastos de la familia.</p>
+            <dl class="facts">
+              <div class="fact"><dt>Apertura</dt><dd>{{ tasas.ahorro_apertura }}</dd></div>
+              <div class="fact"><dt>Disponibilidad</dt><dd>Inmediata<small>Liquidez en todo momento</small></dd></div>
+            </dl>
+            <a class="btn btn-leaf save-btn" href="{{ wa_msg('la cuenta de ahorro a la vista') }}" target="_blank" rel="noopener">Solicitar información <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </div>
+        </article>
+        <article class="save-card">
+          <div class="save-photos">
+            <img src="img/ahorro-plazo-fijo.jpg" alt="Planta que crece entre monedas apiladas" width="1200" height="800" loading="lazy">
+          </div>
+          <div class="save-body">
+            <span class="eyebrow">Depósito a plazo fijo</span>
+            <h3>Más rendimiento para tu dinero.</h3>
+            <p>Tu depósito gana una tasa de interés de alto rendimiento, desde el {{ tasa }}% anual. Elige el plazo que más te convenga: {{ plazos_o }} meses. Al vencimiento, recibes tu capital o lo renuevas de forma automática, como prefieras.</p>
+            <dl class="facts facts-3">
+              <div class="fact"><dt>Apertura mínima</dt><dd>{{ tasas.plazo_fijo_apertura }}</dd></div>
+              <div class="fact"><dt>Plazos</dt><dd>{{ plazos_y }}<small>meses</small></dd></div>
+              <div class="fact"><dt>Tasa</dt><dd>Desde {{ tasa }}%<small>anual</small></dd></div>
+            </dl>
+            <a class="btn btn-leaf save-btn" href="{{ wa_msg('el depósito a plazo fijo') }}" target="_blank" rel="noopener">Solicitar información <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </div>
+        </article>
+      </div>
+      <div class="share-note">
+        <div class="share-coin" aria-hidden="true">{{ accion_corta }}</div>
+        <p><strong>Requisito para ambas cuentas:</strong> pagar la suscripción de una acción preferente de {{ tasas.accion_preferente }}. Con ella formas parte de Mi Crédito.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Nuestra gente -->
+  <section class="people on-dark" aria-labelledby="gente-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Nuestra gente</span>
+        <h2 id="gente-title">Trabajamos para quienes levantan el país todos los días.</h2>
+        <p>Productores, comerciantes, artesanos y familias de nuestras comunidades rurales. Su esfuerzo es la razón de ser de Mi Crédito.</p>
+      </div>
+    </div>
+    <div class="slogan"><p>“Nos inspiras a crecer juntos”</p></div>
+  </section>
+
+  <!-- Clientes -->
+  <section id="clientes" class="clients" aria-labelledby="cli-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Nuestros clientes</span>
+        <h2 id="cli-title">Negocios que crecen con Mi Crédito.</h2>
+      </div>
+      <ul class="offer-list">
+{% for c in clientes %}{% set im = foto(c.foto) %}
+        <li class="offer{{ im.clase }}">
+          <figure class="offer-photo" style="--pos:{{ c.enfoque or '50% 50%' }}"><img src="{{ im.src }}" alt="Cliente de Mi Crédito" width="{{ im.w }}" height="{{ im.h }}" loading="lazy"></figure>
+          <div class="offer-body">
+            <h3>{{ c.titulo }}</h3>
+{% if c.nota %}            <p class="offer-tag">{{ c.nota }}</p>
+{% endif %}            <p>{{ c.texto }}</p>
+            <a class="btn btn-leaf" href="{{ wa_credito(c.tema_whatsapp or c.titulo) }}" target="_blank" rel="noopener">Solicitar información <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </div>
+        </li>
+{% endfor %}      </ul>
+    </div>
+  </section>
+
+  <!-- Nosotros -->
+  <section id="nosotros" aria-labelledby="nos-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Nosotros</span>
+        <h2 id="nos-title">Microfinanzas con compromiso social.</h2>
+        <p>Mi Crédito S.C. de R.L. de C.V. ofrece ahorro, depósitos a plazo y créditos desde Ciudad El Triunfo, Usulután Norte.</p>
+      </div>
+      <div class="about-grid">
+        <div class="mv">
+          <span class="eyebrow">Misión</span>
+          <h3>{{ nosotros.mision_titulo }}</h3>
+          <p>{{ nosotros.mision }}</p>
+        </div>
+        <div class="mv">
+          <span class="eyebrow">Visión</span>
+          <h3>{{ nosotros.vision_titulo }}</h3>
+          <p>{{ nosotros.vision }}</p>
+        </div>
+      </div>
+      <div class="values">
+        <h3>Nuestros valores</h3>
+        <ul class="chips">
+          {% for v in nosotros.valores %}<li>{{ v }}</li>{% endfor +%}
+        </ul>
+      </div>
+      <div class="audience audience--text">
+        <div>
+          <span class="eyebrow">A quién servimos</span>
+          <h3>Para quienes no han tenido acceso a la banca tradicional.</h3>
+          <p>Atendemos principalmente a personas del sector informal: el vendedor del mercado, la señora que tiene su tienda, el productor que siembra su parcela. Les ayudamos a ordenar sus finanzas y a dar el siguiente paso.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pre-solicitud -->
+  <section id="solicitud" class="apply" aria-labelledby="sol-title">
+    <div class="wrap apply-grid">
+      <div class="sec-head">
+        <span class="eyebrow" style="color:#0d140f">Solicitud de crédito</span>
+        <h2 id="sol-title">Empieza tu solicitud en un minuto.</h2>
+        <p>Completa tus datos y envíalos por WhatsApp. Un asesor te contactará para explicarte los requisitos y el siguiente paso.</p>
+        <ol class="steps">
+          <li>Completa el formulario.</li>
+          <li>Envía el mensaje por WhatsApp.</li>
+          <li>Un asesor te responde y te orienta.</li>
+        </ol>
+      </div>
+      <form class="card" id="applyForm" novalidate>
+        <div class="row">
+          <label for="f-nombre">Nombre completo<input id="f-nombre" name="nombre" autocomplete="name" placeholder="Ej. María López" required></label>
+          <label for="f-tel">Teléfono<input id="f-tel" name="telefono" inputmode="tel" autocomplete="tel" placeholder="Ej. 7000-0000" required></label>
+        </div>
+        <div class="row">
+          <label for="f-tipo">Tipo de crédito
+            <select id="f-tipo" name="tipo" required>
+              <option value="">Selecciona…</option>
+              {% for c in creditos.lineas %}<option>{{ c.titulo }}</option>{% endfor %}<option>Microcrédito multidestino</option><option>Ahorro o depósito a plazo</option>
+            </select>
+          </label>
+          <label for="f-monto">Monto aproximado (US$)<input id="f-monto" name="monto" inputmode="decimal" placeholder="Ej. 1,500"></label>
+        </div>
+        <label for="f-muni">Municipio donde vive<input id="f-muni" name="municipio" placeholder="Ej. Ciudad El Triunfo"></label>
+        <label for="f-msg">¿Para qué lo necesitas? (opcional)<textarea id="f-msg" name="mensaje" placeholder="Cuéntanos brevemente"></textarea></label>
+        <p class="form-err" id="formErr" hidden>Escribe tu nombre, tu teléfono y el tipo de crédito para continuar.</p>
+        <button class="btn btn-ink" type="submit"><svg aria-hidden="true"><use href="#i-wa"/></svg> Preparar mensaje de WhatsApp</button>
+        <div class="wa-ready" id="waReady" hidden>
+          <p>Tu mensaje está listo. Abre WhatsApp para enviarlo al {{ contacto.whatsapp }}.</p>
+          <a class="btn btn-leaf" id="waLink" href="{{ wa }}" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg> Abrir WhatsApp</a>
+        </div>
+        <p class="form-note">Tus datos solo se usan para atender tu solicitud. Enviar este mensaje no compromete tu aprobación.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Contacto -->
+  <section id="contacto" aria-labelledby="con-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Contacto</span>
+        <h2 id="con-title">Visítanos o escríbenos.</h2>
+        <p>{{ contacto.texto_visita }}</p>
+      </div>
+      <div class="contact-grid">
+        <dl class="channels">
+          <div class="channel">
+            <span class="ic"><svg aria-hidden="true"><use href="#i-wa"/></svg></span>
+            <div><dt>WhatsApp</dt><dd>{{ contacto.whatsapp }}</dd></div>
+            <a class="go" href="{{ wa }}" target="_blank" rel="noopener">Escribir</a>
+          </div>
+          <div class="channel">
+            <span class="ic"><svg aria-hidden="true"><use href="#i-phone"/></svg></span>
+            <div><dt>Teléfono</dt><dd>{{ contacto.telefono }}</dd></div>
+            <button class="copy" type="button" data-copy="{{ contacto.telefono }}">Copiar</button>
+          </div>
+          <div class="channel">
+            <span class="ic"><svg aria-hidden="true"><use href="#i-mail"/></svg></span>
+            <div><dt>Correo</dt><dd>{{ contacto.correo }}</dd></div>
+            <button class="copy" type="button" data-copy="{{ contacto.correo }}">Copiar</button>
+          </div>
+          <div class="channel">
+            <span class="ic"><svg aria-hidden="true"><use href="#i-clock"/></svg></span>
+            <div><dt>Horario de atención</dt><dd>{{ contacto.horario }}</dd></div>
+            <span></span>
+          </div>
+          <div class="channel">
+            <span class="ic"><svg aria-hidden="true"><use href="#i-fb"/></svg></span>
+            <div><dt>Facebook</dt><dd>Mi Crédito S.C.</dd></div>
+            <a class="go" href="{{ contacto.facebook }}" target="_blank" rel="noopener">Seguir</a>
+          </div>
+        </dl>
+        <a class="map-card" href="https://www.google.com/maps/search/?api=1&amp;query=13.560146,-88.430919" target="_blank" rel="noopener" aria-label="Abrir la ubicación de Mi Crédito en Google Maps">
+          <canvas id="mapCanvas" aria-hidden="true"></canvas>
+          <div class="map-info">
+            <span class="coords">13.5601° N · 88.4309° O</span>
+            <h3>{{ contacto.direccion }}</h3>
+            <p>Usulután Norte, El Salvador</p>
+            <span class="btn btn-leaf"><svg aria-hidden="true"><use href="#i-pin"/></svg> Cómo llegar</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+{% include "_pie.j2" %}
+
+{% include "_wa_flotante.j2" %}
+
+<script>
+(function(){
+  // Menú móvil
+  var btn=document.getElementById('menuBtn'), nav=document.getElementById('mainNav');
+  function setNav(open){btn.setAttribute('aria-expanded',open);nav.hidden=!open;}
+  var mq=window.matchMedia('(max-width:900px)');
+  function sync(){ if(mq.matches){setNav(false);} else {nav.hidden=false;btn.setAttribute('aria-expanded','false');} }
+  sync(); mq.addEventListener ? mq.addEventListener('change',sync) : mq.addListener(sync);
+  btn.addEventListener('click',function(){setNav(btn.getAttribute('aria-expanded')!=='true');});
+  nav.addEventListener('click',function(e){ if(e.target.tagName==='A' && mq.matches) setNav(false); });
+
+  // Año
+  document.getElementById('yr').textContent=new Date().getFullYear();
+
+  // Copiar
+  document.querySelectorAll('.copy').forEach(function(b){
+    b.addEventListener('click',function(){
+      var t=b.getAttribute('data-copy');
+      var done=function(){b.textContent='Copiado';setTimeout(function(){b.textContent='Copiar';},1800);};
+      try{ navigator.clipboard.writeText(t).then(done,function(){selectText(b);}); }catch(e){ selectText(b); }
+    });
+  });
+  function selectText(b){var dd=b.parentNode.querySelector('dd');var r=document.createRange();r.selectNodeContents(dd);var s=getSelection();s.removeAllRanges();s.addRange(r);}
+
+  // Pre-solicitud por WhatsApp
+  var form=document.getElementById('applyForm'), err=document.getElementById('formErr'), ready=document.getElementById('waReady'), link=document.getElementById('waLink');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=function(id){return document.getElementById(id).value.trim();};
+    if(!v('f-nombre')||!v('f-tel')||!v('f-tipo')){err.hidden=false;ready.hidden=true;return;}
+    err.hidden=true;
+    var lines=['Hola, Mi Crédito. Quiero solicitar información.','Nombre: '+v('f-nombre'),'Teléfono: '+v('f-tel'),'Producto: '+v('f-tipo')];
+    if(v('f-monto')) lines.push('Monto aproximado: $'+v('f-monto'));
+    if(v('f-muni')) lines.push('Municipio: '+v('f-muni'));
+    if(v('f-msg')) lines.push('Detalle: '+v('f-msg'));
+    link.href='{{ wa }}?text='+encodeURIComponent(lines.join('\n'));
+    ready.hidden=false;
+  });
+
+  // Mapa ilustrado de la ubicación (sin servicios externos)
+  var c=document.getElementById('mapCanvas'), ctx=c.getContext('2d');
+  function draw(){
+    var r=c.getBoundingClientRect(), d=window.devicePixelRatio||1;
+    c.width=r.width*d; c.height=r.height*d; ctx.setTransform(d,0,0,d,0,0);
+    var w=r.width,h=r.height;
+    ctx.fillStyle='#0d140f'; ctx.fillRect(0,0,w,h);
+    // manzanas
+    ctx.strokeStyle='rgba(154,217,91,.10)'; ctx.lineWidth=1;
+    for(var x=-40;x<w+40;x+=46){ctx.beginPath();ctx.moveTo(x,0);ctx.lineTo(x+30,h);ctx.stroke();}
+    for(var y=10;y<h;y+=40){ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(w,y-14);ctx.stroke();}
+    // calles principales
+    ctx.strokeStyle='rgba(255,255,255,.22)'; ctx.lineWidth=7; ctx.lineCap='round';
+    ctx.beginPath(); ctx.moveTo(-10,h*.42); ctx.bezierCurveTo(w*.3,h*.36,w*.6,h*.44,w+10,h*.30); ctx.stroke();
+    ctx.lineWidth=4;
+    ctx.beginPath(); ctx.moveTo(w*.18,-10); ctx.lineTo(w*.30,h+10); ctx.stroke();
+    ctx.beginPath(); ctx.moveTo(w*.66,-10); ctx.lineTo(w*.58,h+10); ctx.stroke();
+    // 3a Calle Oriente resaltada
+    ctx.strokeStyle='#9ad95b'; ctx.lineWidth=4;
+    ctx.beginPath(); ctx.moveTo(w*.26,h*.24); ctx.lineTo(w+10,h*.14); ctx.stroke();
+    ctx.fillStyle='rgba(154,217,91,.9)'; ctx.font='600 11px "Albert Sans",Arial,sans-serif';
+    ctx.save(); ctx.translate(w*.70,h*.155); ctx.rotate(-Math.atan2(h*.10,w*.74)); ctx.fillText('3a CALLE ORIENTE',0,-8); ctx.restore();
+    // pin
+    var px=w*.47, py=h*.21;
+    ctx.fillStyle='rgba(154,217,91,.18)'; ctx.beginPath(); ctx.arc(px,py,26,0,Math.PI*2); ctx.fill();
+    ctx.fillStyle='#9ad95b'; ctx.beginPath(); ctx.arc(px,py,9,0,Math.PI*2); ctx.fill();
+    ctx.fillStyle='#0d140f'; ctx.beginPath(); ctx.arc(px,py,3.5,0,Math.PI*2); ctx.fill();
+  }
+  draw(); window.addEventListener('resize',draw);
+  if(document.fonts&&document.fonts.ready) document.fonts.ready.then(draw);
+})();
+</script>
+<script>
+(function(){
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  /* Carrusel del encabezado */
+  var hero=document.querySelector('.hero'); if(hero){
+    var texts=hero.querySelectorAll('.hero-text'), slides=hero.querySelectorAll('.hero-slide'), dots=hero.querySelectorAll('.hero-dot');
+    var n=slides.length, cur=0, DUR=6000, timer=null, paused=false;
+    hero.style.setProperty('--dur',DUR+'ms');
+    function load(i){var sl=slides[i]; if(!sl)return; var im=sl.querySelector('img'); if(im&&im.dataset.src){im.src=im.dataset.src; im.removeAttribute('data-src');} if(sl.dataset.bg){sl.style.setProperty('--bg','url('+sl.dataset.bg+')'); sl.removeAttribute('data-bg');}}
+    function show(i){
+      i=(i+n)%n; if(i===cur)return; load(i); load((i+1)%n);
+      [texts,slides].forEach(function(list){list[cur].classList.remove('is-active');list[cur].setAttribute('aria-hidden','true');list[i].classList.add('is-active');list[i].removeAttribute('aria-hidden');});
+      dots[cur].classList.remove('is-active');dots[cur].removeAttribute('aria-current');
+      void dots[i].offsetWidth; dots[i].classList.add('is-active');dots[i].setAttribute('aria-current','true');
+      cur=i; schedule();
+    }
+    function schedule(){clearTimeout(timer); if(reduce||paused||document.hidden)return; timer=setTimeout(function(){show(cur+1);},DUR);}
+    function pause(v){paused=v; hero.classList.toggle('is-paused',v); if(v){clearTimeout(timer);} else {var d=dots[cur]; d.classList.remove('is-active'); void d.offsetWidth; d.classList.add('is-active'); schedule();}}
+    dots.forEach(function(d){d.addEventListener('click',function(){show(+d.dataset.go);});});
+    hero.addEventListener('mouseenter',function(){pause(true);}); hero.addEventListener('mouseleave',function(){pause(false);});
+    hero.addEventListener('focusin',function(){pause(true);}); hero.addEventListener('focusout',function(){pause(false);});
+    document.addEventListener('visibilitychange',schedule);
+    window.addEventListener('load',function(){for(var k=1;k<n;k++)load(k);});
+    schedule();
+  }
+  /* Conteo de la tasa */
+  var cu=document.querySelector('.count-up');
+  if(cu&&!reduce&&'IntersectionObserver' in window){
+    var to=+cu.dataset.to, done=false;
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){ if(e.isIntersecting&&!done){done=true; io.disconnect(); var t0=null; cu.textContent='0%';
+      var step=function(ts){if(!t0)t0=ts; var k=Math.min(1,(ts-t0)/1400); var e2=1-Math.pow(1-k,3); cu.textContent=(k<1?(to*e2).toFixed(1):to)+'%'; if(k<1)requestAnimationFrame(step);};
+      requestAnimationFrame(step);} });},{threshold:.6});
+    io.observe(cu);
+  }
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "bfbb56c62bc74e24ab166fdcb131fdc2"}'></script><!-- End Cloudflare Web Analytics -->
+</body></html>

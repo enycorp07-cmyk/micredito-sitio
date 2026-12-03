@@ -1,0 +1,65 @@
+[
+  {
+    "etiqueta": "Ciudad El Triunfo · Usulután Norte",
+    "titulo": "Crédito y ahorro para la gente que *trabaja y hace crecer* El Salvador.",
+    "texto": "Somos una institución de microfinanzas al servicio de comerciantes, productores y familias que la banca tradicional no ha tomado en cuenta. Te atendemos en persona y te respondemos rápido.",
+    "foto": "/img/cliente-carreta-retrato.jpg",
+    "descripcion_foto": "Cliente de Mi Crédito junto a su yunta de bueyes y su carreta",
+    "enfoque": "50% 62%",
+    "tema_whatsapp": ""
+  },
+  {
+    "etiqueta": "Crédito agropecuario",
+    "titulo": "Impulsamos el *campo salvadoreño*.",
+    "texto": "Financiamiento para la siembra, la cosecha y el cuidado de tu ganado, en los tiempos que el campo necesita.",
+    "foto": "/img/cliente-milpa.jpg",
+    "descripcion_foto": "Clienta de Mi Crédito en su milpa",
+    "enfoque": "38% 68%",
+    "tema_whatsapp": "agropecuario"
+  },
+  {
+    "etiqueta": "Crédito para comercio",
+    "titulo": "Tu negocio, *siempre surtido*.",
+    "texto": "Capital de trabajo para comprar más mercadería, ampliar tu inventario y vender más.",
+    "foto": "/img/cliente-tienda.jpg",
+    "descripcion_foto": "Clienta de Mi Crédito en su tienda",
+    "enfoque": "38% 50%",
+    "tema_whatsapp": "comercio"
+  },
+  {
+    "etiqueta": "Microcrédito multidestino",
+    "titulo": "Desde *$100.00* para lo que tu negocio necesite.",
+    "texto": "Una máquina nueva, materiales o capital para un pedido especial, con un trámite ágil.",
+    "foto": "/img/cliente-costureria.jpg",
+    "descripcion_foto": "Clienta de Mi Crédito en su taller de costura",
+    "enfoque": "72% 50%",
+    "tema_whatsapp": "microcrédito multidestino"
+  },
+  {
+    "etiqueta": "Crédito para emprender",
+    "titulo": "Abre o amplía *tu propio negocio*.",
+    "texto": "Financiamos capital de trabajo o inversión para lo que necesites.",
+    "foto": "/img/cliente-panaderia.jpg",
+    "descripcion_foto": "Cliente de Mi Crédito con pan recién horneado",
+    "enfoque": "50% 42%",
+    "tema_whatsapp": "emprendimiento"
+  },
+  {
+    "etiqueta": "Crédito para comerciantes",
+    "titulo": "Capital para que *tu venta no pare*.",
+    "texto": "Financiamiento para comprar tus insumos y vender más cada día.",
+    "foto": "/img/cliente-tamales.jpg",
+    "descripcion_foto": "Clienta de Mi Crédito preparando tamales",
+    "enfoque": "50% 50%",
+    "tema_whatsapp": "comerciantes"
+  },
+  {
+    "etiqueta": "Capital de trabajo",
+    "titulo": "Una respuesta rápida para que *no pierdas ventas*.",
+    "texto": "Compra tus insumos por mayor y mantén tu negocio abastecido.",
+    "foto": "/img/cliente-venta.jpg",
+    "descripcion_foto": "Clienta de Mi Crédito con su venta de elotes",
+    "enfoque": "50% 74%",
+    "tema_whatsapp": "capital de trabajo"
+  }
+]
